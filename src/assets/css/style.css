@@ -1,0 +1,46 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #EEE;
+    font-family: sans-serif;
+}
+.whole-cards{
+    display: flex;
+    justify-content: center;
+}
+
+.whole-cards .cards{
+    height: 320px;
+    border-radius: 5px;
+    width: 17%;
+    background-color: #fff;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    margin-left: 30px;
+    margin-top: 2%;
+    border-bottom: 3px solid red;
+}
+.whole-cards .cards .img{
+    display: block;
+    margin: auto;
+    text-align: center;
+    padding-top: 10px;
+}
+.whole-cards .cards h5{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 15px;
+}
+.whole-cards .cards .desc{
+    display: block;
+    text-align: center;
+    margin-top: -20px;
+}
+.whole-cards .cards .desc span{
+    color: #540863;
+}
+.whole-cards .cards .price{
+    display: block;
+    text-align: center;
+    padding-top: 7px;
+    font-weight: bold;
+}
